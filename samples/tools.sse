@@ -1,0 +1,14 @@
+: synthetic, parallel tools
+
+data: {"choices":[{"index":0,"delta":{"role":"assistant","content":null}}]}
+
+data: {"choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"name":"weather","arguments":"{\"city\":\""}},{"index":1,"function":{"name":"time","arguments":"{"}}]}}]}
+
+data: {"choices":[{"index":0,"delta":{"tool_calls":[{"index":1,"function":{"arguments":"}"}},{"index":0,"function":{"arguments":"東京\"}"}}]}}]}
+
+data: {"choices":[{"index":0,"delta":{},"finish_reason":"tool_calls"}]}
+
+data: {"choices":[],"usage":{"prompt_tokens":21,"completion_tokens":15,"total_tokens":36}}
+
+data: [DONE]
+

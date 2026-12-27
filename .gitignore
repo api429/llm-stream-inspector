@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+.env*
+.DS_Store
+*.log
+*.sse
+!samples/*.sse
+captures/
+*.jsonl
+*.har

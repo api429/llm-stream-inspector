@@ -1,0 +1,13 @@
+{
+  "name": "llm-stream-inspector",
+  "version": "1.0.0",
+  "description": "Offline diagnostics for OpenAI-compatible Chat Completions SSE captures",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.js",
+  "bin": { "llm-stream-inspector": "./cli.js" },
+  "files": ["index.js", "cli.js", "samples", "README.ru.md"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "private": true
+}
